@@ -9,7 +9,7 @@
   <link rel="canonical" href="https://aerakoni.org/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Nagarajulu (Naga) Aerakoni — Independent Security Researcher" />
-  <meta property="og:description" content="Runtime Information-Flow Control (DIFC), AI Agent &amp; MCP Security, and Protocol Security Research. 21 published GitHub Security Advisories, WIRE-DIFC paper, and creator of mcp-cage." />
+  <meta property="og:description" content="Runtime Information-Flow Control (DIFC), AI Agent &amp; MCP Security, and Protocol Security Research. 23 published GitHub Security Advisories, WIRE-DIFC paper, and creator of mcp-cage." />
   <meta property="og:url" content="https://aerakoni.org/" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
@@ -22,7 +22,7 @@
         <ul class="nav-list">
           <li><a href="#research">Research</a></li>
           <li><a href="#software">Open Source &amp; Book</a></li>
-          <li><a href="#advisories">Advisories (21)</a></li>
+          <li><a href="#advisories">Advisories (23)</a></li>
           <li><a href="#service">Peer Review &amp; Contact</a></li>
         </ul>
       </nav>
@@ -62,8 +62,8 @@
 
       <div class="stats-grid">
         <div class="stat-card">
-          <span class="stat-value">21 Published</span>
-          <span class="stat-label">Credited GitHub Security Advisories (2 Critical, 7 High)</span>
+          <span class="stat-value">23 Published</span>
+          <span class="stat-label">Credited GitHub Security Advisories (2 Critical, 9 High)</span>
         </div>
         <div class="stat-card">
           <span class="stat-value">WIRE-DIFC</span>
@@ -161,13 +161,13 @@
     <section id="advisories">
       <h2>Published Security Advisories</h2>
       <p class="advisory-intro">
-        Credited independent security disclosures (<code>@nagarajulu</code>) officially published via GitHub Security Advisories across AI/MCP ecosystems and network, TLS, and DNS infrastructure (<strong>21 published GHSAs</strong>: 2 Critical, 7 High, 10 Medium, 2 Low).
+        Credited independent security disclosures (<code>@nagarajulu</code>) officially published via GitHub Security Advisories across AI/MCP ecosystems and network, TLS, and DNS infrastructure (<strong>23 published GHSAs</strong>: 2 Critical, 9 High, 10 Medium, 2 Low).
       </p>
 
       <div class="table-group">
         <div tabindex="0" role="region" aria-labelledby="mcp-advisories-caption" class="table-wrapper">
           <table class="advisory-table">
-            <caption id="mcp-advisories-caption">AI &amp; Model Context Protocol (MCP) Security (13)</caption>
+            <caption id="mcp-advisories-caption">AI &amp; Model Context Protocol (MCP) Security (14)</caption>
             <thead>
               <tr>
                 <th scope="col">Advisory ID</th>
@@ -206,6 +206,12 @@
                 <td><code>cisco-open/network-sketcher</code></td>
                 <td><span class="sev sev--high">High (7.4)</span></td>
                 <td><code>CWE-22</code>, <code>CWE-88</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/pamosima/network-mcp-docker-suite/security/advisories/GHSA-45fv-p57j-w2qf">GHSA-45fv-p57j-w2qf</a></th>
+                <td><code>pamosima/network-mcp-docker-suite</code></td>
+                <td><span class="sev sev--high">High (7.1)</span></td>
+                <td><code>CWE-20</code>, <code>CWE-22</code>, <code>CWE-285</code></td>
               </tr>
               <tr>
                 <th scope="row"><a href="https://github.com/INFOKOM-KI/Wazuh-MCP-Server/security/advisories/GHSA-29pg-v242-fjjq">GHSA-29pg-v242-fjjq</a></th>
@@ -263,7 +269,7 @@
       <div class="table-group">
         <div tabindex="0" role="region" aria-labelledby="network-advisories-caption" class="table-wrapper">
           <table class="advisory-table">
-            <caption id="network-advisories-caption">Network, TLS &amp; DNS Security (8)</caption>
+            <caption id="network-advisories-caption">Network, TLS &amp; DNS Security (9)</caption>
             <thead>
               <tr>
                 <th scope="col">Advisory ID</th>
@@ -278,6 +284,12 @@
                 <td><code>tg123/sshpiper</code></td>
                 <td><span class="sev sev--critical">Critical (9.0)</span></td>
                 <td><code>CWE-287</code>, <code>CWE-636</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/libp2p/go-libp2p/security/advisories/GHSA-3w36-v2mx-qw5j">GHSA-3w36-v2mx-qw5j</a></th>
+                <td><code>libp2p/go-libp2p</code></td>
+                <td><span class="sev sev--high">High (7.5)</span></td>
+                <td><code>CWE-400</code>, <code>CWE-672</code></td>
               </tr>
               <tr>
                 <th scope="row"><a href="https://github.com/wangwanjie/gately/security/advisories/GHSA-p7jm-gw78-6hwm">GHSA-p7jm-gw78-6hwm</a></th>
