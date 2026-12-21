@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Nagarajulu (Naga) Aerakoni | Independent Security Researcher &amp; Distributed Systems Architect</title>
+  <meta name="description" content="Independent Security Researcher and Distributed Systems Architect specializing in runtime Information-Flow Control (DIFC), Model Context Protocol (MCP) &amp; AI agent security, and transport-layer protocol security. Creator of mcp-cage and author of WIRE-DIFC." />
+  <link rel="canonical" href="https://aerakoni.org/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nagarajulu (Naga) Aerakoni — Independent Security Researcher" />
+  <meta property="og:description" content="Runtime Information-Flow Control (DIFC), AI Agent &amp; MCP Security, and Protocol Security Research. 21 published GitHub Security Advisories, WIRE-DIFC paper, and creator of mcp-cage." />
+  <meta property="og:url" content="https://aerakoni.org/" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="#main-heading" class="skip-link visually-hidden">Skip to main content</a>
+    <div class="container header-inner">
+      <a href="#main-heading" class="site-brand">Nagarajulu Aerakoni</a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#research">Research</a></li>
+          <li><a href="#software">Open Source &amp; Book</a></li>
+          <li><a href="#advisories">Advisories (21)</a></li>
+          <li><a href="#service">Peer Review &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero / Researcher Identity -->
+    <section class="hero">
+      <span class="eyebrow">Independent Security Researcher · Seattle, WA</span>
+      <h1 id="main-heading" tabindex="-1">Nagarajulu (Naga) Aerakoni</h1>
+      <p class="hero-subtitle">Distributed Systems Architect · Runtime Information-Flow Control (DIFC) · Agentic AI &amp; Protocol Security</p>
+      <p class="hero-bio">
+        I research and build deterministic runtime security architectures, OS-process-isolated reference monitors, and high-assurance transport and protocol defenses for autonomous AI agents and distributed systems. Over 14+ years of production systems engineering, my focus has centered on zero-trust service boundaries (mTLS, certificate pinning, PKI), large-scale cloud reliability, and empirical vulnerability discovery across the Model Context Protocol (MCP) and network infrastructure ecosystems.
+      </p>
+
+      <ul class="identity-links" role="list">
+        <li>
+          <a class="pill-link pill-link--primary" href="mailto:naga@aerakoni.org">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            naga@aerakoni.org
+          </a>
+        </li>
+        <li>
+          <a class="pill-link" href="https://orcid.org/0009-0003-4269-0169">ORCID: 0009-0003-4269-0169</a>
+        </li>
+        <li>
+          <a class="pill-link" href="https://github.com/nagarajulu">GitHub (@nagarajulu)</a>
+        </li>
+        <li>
+          <a class="pill-link" href="https://www.linkedin.com/in/nagarajulu/">LinkedIn</a>
+        </li>
+        <li>
+          <a class="pill-link" href="https://pypi.org/project/mcp-cage/">PyPI (mcp-cage)</a>
+        </li>
+      </ul>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-value">21 Published</span>
+          <span class="stat-label">Credited GitHub Security Advisories (2 Critical, 7 High)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">WIRE-DIFC</span>
+          <span class="stat-label">Zenodo DOI &amp; Elsevier SSRN Preprint (Sole Author)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">160 Pages · 25 Labs</span>
+          <span class="stat-label">The AI Security Primer (CC BY 4.0 Open Book)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">14+ Years</span>
+          <span class="stat-label">Distributed Systems, Cloud &amp; Applied Security</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research & Publications -->
+    <section id="research">
+      <h2>Research &amp; Publications</h2>
+      <div class="card-stack">
+        <article class="card">
+          <h3>WIRE-DIFC: Zero-Annotation Wire-Level Information Flow Control, Provider-Binding Canonicalization, and Schema-to-Kernel Sandboxing for Multi-Transport AI Agents</h3>
+          <p class="card-meta"><strong>Nagarajulu Aerakoni</strong> (Sole Author) · Technical Preprint (2026) · Computer Security &amp; Artificial Intelligence</p>
+          <p>
+            Formalizes a session-level dual-lattice Decentralized Information-Flow Control (DIFC) reference monitor persisted in an atomic out-of-process SQLite WAL kernel that mediates both JSON-RPC 2.0 MCP transports and native CLI/IDE agent lifecycle hooks. Introduces format-preserving wire secret scrubbing, provider-binding canonicalization, scoped workspace edit leases, and a large-scale empirical audit of open-source MCP server implementations and toxic-flow paths.
+          </p>
+          <div class="card-links">
+            <a href="https://doi.org/10.5281/zenodo.24642291">Zenodo DOI (10.5281/zenodo.24642291)</a>
+            <a href="https://papers.ssrn.com/abstract=7766138">Elsevier SSRN (Abstract 7766138)</a>
+            <a href="https://github.com/nagarajulu/mcp-cage">Reproducibility Artifact (mcp-cage)</a>
+          </div>
+          <ul class="tag-list" role="list">
+            <li class="tag">Information-Flow Control</li>
+            <li class="tag">Model Context Protocol (MCP)</li>
+            <li class="tag">Confused Deputy Defense</li>
+            <li class="tag">OS Sandboxing</li>
+          </ul>
+        </article>
+
+        <div class="card">
+          <h3>Core Research Focus Areas</h3>
+          <ul class="bullet-list">
+            <li><strong>Agentic &amp; LLM Runtime Security:</strong> Dual-lattice taint tracking, indirect prompt injection (XPIA) containment, Lethal Trifecta mitigation, and tool/skill supply-chain verification.</li>
+            <li><strong>Protocol &amp; Transport Security:</strong> Mutual TLS (mTLS), certificate pinning, PKI/X.509 validation, DNS/proxy trust boundaries, and zero-trust external API authentication.</li>
+            <li><strong>Empirical Vulnerability Discovery:</strong> Polyglot static/dynamic auditing of production open-source AI agent infrastructure, proxies, and network daemons with coordinated vendor disclosure.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Source Software & Technical Book -->
+    <section id="software">
+      <h2>Open-Source Software &amp; Technical Writing</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>mcp-cage (v0.4.6)</h3>
+          <p class="card-meta">Zero-Dependency Python 3.11+ · MIT License · PyPI &amp; GitHub</p>
+          <p>
+            Zero-code wire proxy and native-hook runtime security firewall for AI coding agents (Claude Code, Cursor, Codex CLI, Gemini CLI) and MCP servers. Enforces cross-process bidirectional secret scrubbing (18+ secret classes), atomic SQLite WAL dual-lattice taint tracking, 34 empirical CWE parameter guards, macOS Seatbelt / Linux Landlock profile compilation, and polyglot <code>audit-server</code> scanning.
+          </p>
+          <div class="card-links">
+            <a href="https://nagarajulu.github.io/mcp-cage/">mcp-cage Interactive Sandbox</a>
+            <a href="https://github.com/nagarajulu/mcp-cage">mcp-cage GitHub Repository</a>
+            <a href="https://pypi.org/project/mcp-cage/">mcp-cage on PyPI</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>The AI Security Primer (v1.0)</h3>
+          <p class="card-meta">160 Reviewed Pages · 25 Hands-On Labs · CC BY 4.0 / MIT</p>
+          <p>
+            A free, vendor-neutral, diagram-first engineering reference and Break-and-Fix lab suite mapping modern LLM, RAG, and MCP/agentic vulnerabilities directly back to classical systems security principles—crosswalked across OWASP Top 10 for LLM &amp; Agentic Applications, MITRE ATLAS, and NIST AI RMF.
+          </p>
+          <div class="card-links">
+            <a href="https://nagarajulu.github.io/ai-security-primer/">Read The AI Security Primer</a>
+            <a href="https://github.com/nagarajulu/ai-security-primer">AI Security Primer GitHub</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>KineticBloom</h3>
+          <p class="card-meta">Offline-First Assistive PWA · WCAG 2.2 AA · Zero Telemetry</p>
+          <p>
+            Privacy-first home movement and primitive reflex co-regulation companion built for parents, caregivers, and pediatric occupational therapists supporting neurodivergent children across 11 primitive reflexes and 51 evidence-based pathways.
+          </p>
+          <div class="card-links">
+            <a href="https://kineticbloom.org">Visit KineticBloom Web App</a>
+            <a href="https://github.com/nagarajulu/kinetic-bloom">KineticBloom GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Published Security Advisories -->
+    <section id="advisories">
+      <h2>Published Security Advisories</h2>
+      <p class="advisory-intro">
+        Credited independent security disclosures (<code>@nagarajulu</code>) officially published via GitHub Security Advisories across AI/MCP ecosystems and network, TLS, and DNS infrastructure (<strong>21 published GHSAs</strong>: 2 Critical, 7 High, 10 Medium, 2 Low).
+      </p>
+
+      <div class="table-group">
+        <div tabindex="0" role="region" aria-labelledby="mcp-advisories-caption" class="table-wrapper">
+          <table class="advisory-table">
+            <caption id="mcp-advisories-caption">AI &amp; Model Context Protocol (MCP) Security (13)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Advisory ID</th>
+                <th scope="col">Repository</th>
+                <th scope="col">Severity (CVSS)</th>
+                <th scope="col">CWE Class</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><a href="https://github.com/datalayer/jupyter-mcp-server/security/advisories/GHSA-rvjm-7hvp-f868">GHSA-rvjm-7hvp-f868</a></th>
+                <td><code>datalayer/jupyter-mcp-server</code></td>
+                <td><span class="sev sev--critical">Critical (9.6)</span></td>
+                <td><code>CWE-862</code>, <code>CWE-918</code>, <code>CWE-942</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/ascending-llc/jarvis-registry/security/advisories/GHSA-8qqg-v359-7gf6">GHSA-8qqg-v359-7gf6</a></th>
+                <td><code>ascending-llc/jarvis-registry</code></td>
+                <td><span class="sev sev--high">High (8.5)</span></td>
+                <td><code>CWE-918</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/lgazo/drawio-mcp-server/security/advisories/GHSA-c583-5mg8-qmwc">GHSA-c583-5mg8-qmwc</a></th>
+                <td><code>lgazo/drawio-mcp-server</code></td>
+                <td><span class="sev sev--high">High (8.3)</span></td>
+                <td><code>CWE-346</code>, <code>CWE-1385</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/zcaceres/fetch-mcp/security/advisories/GHSA-fpff-ph4c-32c8">GHSA-fpff-ph4c-32c8</a></th>
+                <td><code>zcaceres/fetch-mcp</code></td>
+                <td><span class="sev sev--high">High (7.5)</span></td>
+                <td><code>CWE-367</code>, <code>CWE-918</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/cisco-open/network-sketcher/security/advisories/GHSA-qcqc-f354-xx2c">GHSA-qcqc-f354-xx2c</a></th>
+                <td><code>cisco-open/network-sketcher</code></td>
+                <td><span class="sev sev--high">High (7.4)</span></td>
+                <td><code>CWE-22</code>, <code>CWE-88</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/INFOKOM-KI/Wazuh-MCP-Server/security/advisories/GHSA-29pg-v242-fjjq">GHSA-29pg-v242-fjjq</a></th>
+                <td><code>INFOKOM-KI/Wazuh-MCP-Server</code></td>
+                <td><span class="sev sev--medium">Medium (6.5)</span></td>
+                <td><code>CWE-22</code>, <code>CWE-73</code>, <code>CWE-200</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/icoretech/warden-mcp/security/advisories/GHSA-45jx-7m7g-3wx9">GHSA-45jx-7m7g-3wx9</a></th>
+                <td><code>icoretech/warden-mcp</code></td>
+                <td><span class="sev sev--medium">Medium (6.5)</span></td>
+                <td><code>CWE-200</code>, <code>CWE-863</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/buggregator/server/security/advisories/GHSA-m6gx-9rvr-xgjg">GHSA-m6gx-9rvr-xgjg</a></th>
+                <td><code>buggregator/server</code></td>
+                <td><span class="sev sev--medium">Medium (6.4)</span></td>
+                <td><code>CWE-918</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/customermates/customermates/security/advisories/GHSA-chxw-mx4j-gf5m">GHSA-chxw-mx4j-gf5m</a></th>
+                <td><code>customermates/customermates</code></td>
+                <td><span class="sev sev--medium">Medium (5.4)</span></td>
+                <td><code>CWE-79</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/oaslananka/kicad-mcp-pro/security/advisories/GHSA-r998-943j-x5rg">GHSA-r998-943j-x5rg</a></th>
+                <td><code>oaslananka/kicad-mcp-pro</code></td>
+                <td><span class="sev sev--medium">Medium (5.2)</span></td>
+                <td><code>CWE-22</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/buildswithpaul/Frappe_Assistant_Core/security/advisories/GHSA-98j6-f84w-wq7v">GHSA-98j6-f84w-wq7v</a></th>
+                <td><code>buildswithpaul/Frappe_Assistant_Core</code></td>
+                <td><span class="sev sev--medium">Medium (4.3)</span></td>
+                <td><code>CWE-200</code>, <code>CWE-639</code>, <code>CWE-863</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/patrickchugh/terravision/security/advisories/GHSA-m7rc-5c8j-747x">GHSA-m7rc-5c8j-747x</a></th>
+                <td><code>patrickchugh/terravision</code></td>
+                <td><span class="sev sev--low">Low</span></td>
+                <td><code>CWE-22</code>, <code>CWE-78</code>, <code>CWE-88</code>, <code>CWE-200</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/markrai/scrumboy/security/advisories/GHSA-x3cv-wcmc-vxf2">GHSA-x3cv-wcmc-vxf2</a></th>
+                <td><code>markrai/scrumboy</code></td>
+                <td><span class="sev sev--low">Low (3.0)</span></td>
+                <td><code>CWE-918</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="table-group">
+        <div tabindex="0" role="region" aria-labelledby="network-advisories-caption" class="table-wrapper">
+          <table class="advisory-table">
+            <caption id="network-advisories-caption">Network, TLS &amp; DNS Security (8)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Advisory ID</th>
+                <th scope="col">Repository</th>
+                <th scope="col">Severity (CVSS)</th>
+                <th scope="col">CWE Class</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><a href="https://github.com/tg123/sshpiper/security/advisories/GHSA-37w2-qqmw-fjcw">GHSA-37w2-qqmw-fjcw</a></th>
+                <td><code>tg123/sshpiper</code></td>
+                <td><span class="sev sev--critical">Critical (9.0)</span></td>
+                <td><code>CWE-287</code>, <code>CWE-636</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/wangwanjie/gately/security/advisories/GHSA-p7jm-gw78-6hwm">GHSA-p7jm-gw78-6hwm</a></th>
+                <td><code>wangwanjie/gately</code></td>
+                <td><span class="sev sev--high">High (7.5)</span></td>
+                <td><code>CWE-400</code>, <code>CWE-770</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/SenseUnit/dumbproxy/security/advisories/GHSA-678q-mq3q-jm96">GHSA-678q-mq3q-jm96</a></th>
+                <td><code>SenseUnit/dumbproxy</code></td>
+                <td><span class="sev sev--high">High (7.4)</span></td>
+                <td><code>CWE-295</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/folbricht/routedns/security/advisories/GHSA-x65j-4fx6-g975">GHSA-x65j-4fx6-g975</a></th>
+                <td><code>folbricht/routedns</code></td>
+                <td><span class="sev sev--high">High (7.4)</span></td>
+                <td><code>CWE-295</code>, <code>CWE-297</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/folbricht/routedns/security/advisories/GHSA-rr88-vjwv-87g9">GHSA-rr88-vjwv-87g9</a></th>
+                <td><code>folbricht/routedns</code></td>
+                <td><span class="sev sev--medium">Medium (6.5)</span></td>
+                <td><code>CWE-284</code>, <code>CWE-863</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/folbricht/routedns/security/advisories/GHSA-m3gm-52c8-gq43">GHSA-m3gm-52c8-gq43</a></th>
+                <td><code>folbricht/routedns</code></td>
+                <td><span class="sev sev--medium">Medium (5.9)</span></td>
+                <td><code>CWE-345</code>, <code>CWE-347</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/tg123/sshpiper/security/advisories/GHSA-h6h5-6qp6-4f33">GHSA-h6h5-6qp6-4f33</a></th>
+                <td><code>tg123/sshpiper</code></td>
+                <td><span class="sev sev--medium">Medium (5.3)</span></td>
+                <td><code>CWE-125</code>, <code>CWE-248</code>, <code>CWE-789</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/dorianverlaine/pingclair/security/advisories/GHSA-689v-hjff-432m">GHSA-689v-hjff-432m</a></th>
+                <td><code>dorianverlaine/pingclair</code></td>
+                <td><span class="sev sev--medium">Medium (4.8)</span></td>
+                <td><code>CWE-345</code>, <code>CWE-444</code>, <code>CWE-863</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <p class="advisory-note">Additional responsible disclosures are currently under coordinated vendor remediation.</p>
+    </section>
+
+    <!-- Peer Review, Credentials & Contact -->
+    <section id="service">
+      <h2>Peer Review, Credentials &amp; Contact</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Technical Review &amp; Community Service</h3>
+          <p>
+            Available in an independent personal capacity for academic Artifact Evaluation Committees (AEC), security workshop &amp; standards peer review (OWASP, CSA, MITRE), and cybersecurity / AI engineering judging panels.
+          </p>
+          <p>
+            <strong>Direct Contact:</strong> <a href="mailto:naga@aerakoni.org">naga@aerakoni.org</a><br />
+            <strong>ORCID:</strong> <a href="https://orcid.org/0009-0003-4269-0169">0009-0003-4269-0169</a>
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Education &amp; Certifications</h3>
+          <ul class="bullet-list">
+            <li><strong>M.S. in Computer Science &amp; Technology</strong> — University of Mysore</li>
+            <li><strong>Bachelor's in Computer Science</strong> — Bangalore University</li>
+            <li><strong>Claude Certified Architect — Foundations</strong> (2026)</li>
+            <li><strong>TOGAF 9.1 Certified Enterprise Architect</strong> (The Open Group)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Nagarajulu Aerakoni · Independent Security Research &amp; Open-Source Engineering</span>
+      <span><a href="mailto:naga@aerakoni.org">naga@aerakoni.org</a> · <a href="https://github.com/nagarajulu">GitHub (@nagarajulu)</a></span>
+    </div>
+  </footer>
+</body>
+</html>
