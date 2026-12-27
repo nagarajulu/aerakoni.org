@@ -9,7 +9,7 @@
   <link rel="canonical" href="https://aerakoni.org/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Nagarajulu (Naga) Aerakoni — Independent Security Researcher" />
-  <meta property="og:description" content="Runtime Information-Flow Control (DIFC), AI Agent &amp; MCP Security, and Protocol Security Research. 25 published GitHub Security Advisories, WIRE-DIFC paper, and creator of mcp-cage." />
+  <meta property="og:description" content="Runtime Information-Flow Control (DIFC), AI Agent &amp; MCP Security, and Protocol Security Research. 27 published GitHub Security Advisories, WIRE-DIFC paper, and creator of mcp-cage." />
   <meta property="og:url" content="https://aerakoni.org/" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
@@ -22,7 +22,7 @@
         <ul class="nav-list">
           <li><a href="#research">Research</a></li>
           <li><a href="#software">Open Source &amp; Book</a></li>
-          <li><a href="#advisories">Advisories (25)</a></li>
+          <li><a href="#advisories">Advisories (27)</a></li>
           <li><a href="#service">Peer Review &amp; Contact</a></li>
         </ul>
       </nav>
@@ -65,7 +65,7 @@
 
       <div class="stats-grid">
         <div class="stat-card">
-          <span class="stat-value">25 Published</span>
+          <span class="stat-value">27 Published</span>
           <span class="stat-label">Credited GitHub Security Advisories (2 Critical, 9 High)</span>
         </div>
         <div class="stat-card">
@@ -164,13 +164,13 @@
     <section id="advisories">
       <h2>Published Security Advisories</h2>
       <p class="advisory-intro">
-        Credited independent security disclosures (<code>@nagarajulu</code>) officially published via GitHub Security Advisories across AI/MCP ecosystems and network, TLS, and DNS infrastructure (<strong>25 published GHSAs</strong>: 2 Critical, 9 High, 12 Medium, 2 Low).
+        Credited independent security disclosures (<code>@nagarajulu</code>) officially published via GitHub Security Advisories across AI/MCP ecosystems and network, TLS, and DNS infrastructure (<strong>27 published GHSAs</strong>: 2 Critical, 9 High, 13 Medium, 3 Low).
       </p>
 
       <div class="table-group">
         <div tabindex="0" role="region" aria-labelledby="mcp-advisories-caption" class="table-wrapper">
           <table class="advisory-table">
-            <caption id="mcp-advisories-caption">AI &amp; Model Context Protocol (MCP) Security (15)</caption>
+            <caption id="mcp-advisories-caption">AI &amp; Model Context Protocol (MCP) Security (17)</caption>
             <thead>
               <tr>
                 <th scope="col">Advisory ID</th>
@@ -241,6 +241,12 @@
                 <td><code>CWE-79</code></td>
               </tr>
               <tr>
+                <th scope="row"><a href="https://github.com/SethGammon/Citadel/security/advisories/GHSA-ghqv-5mx6-8p62">GHSA-ghqv-5mx6-8p62</a></th>
+                <td><code>SethGammon/Citadel</code></td>
+                <td><span class="sev sev--medium">Medium (5.3)</span></td>
+                <td><code>CWE-346</code>, <code>CWE-350</code></td>
+              </tr>
+              <tr>
                 <th scope="row"><a href="https://github.com/oaslananka/kicad-mcp-pro/security/advisories/GHSA-r998-943j-x5rg">GHSA-r998-943j-x5rg</a></th>
                 <td><code>oaslananka/kicad-mcp-pro</code></td>
                 <td><span class="sev sev--medium">Medium (5.2)</span></td>
@@ -259,16 +265,22 @@
                 <td><code>CWE-200</code>, <code>CWE-639</code>, <code>CWE-863</code></td>
               </tr>
               <tr>
-                <th scope="row"><a href="https://github.com/patrickchugh/terravision/security/advisories/GHSA-m7rc-5c8j-747x">GHSA-m7rc-5c8j-747x</a></th>
-                <td><code>patrickchugh/terravision</code></td>
-                <td><span class="sev sev--low">Low</span></td>
-                <td><code>CWE-22</code>, <code>CWE-78</code>, <code>CWE-88</code>, <code>CWE-200</code></td>
+                <th scope="row"><a href="https://github.com/b1ff/atlassian-dc-mcp/security/advisories/GHSA-7m7p-h4g3-fw25">GHSA-7m7p-h4g3-fw25</a></th>
+                <td><code>b1ff/atlassian-dc-mcp</code></td>
+                <td><span class="sev sev--low">Low (3.3)</span></td>
+                <td><code>CWE-22</code>, <code>CWE-522</code>, <code>CWE-918</code></td>
               </tr>
               <tr>
                 <th scope="row"><a href="https://github.com/markrai/scrumboy/security/advisories/GHSA-x3cv-wcmc-vxf2">GHSA-x3cv-wcmc-vxf2</a></th>
                 <td><code>markrai/scrumboy</code></td>
                 <td><span class="sev sev--low">Low (3.0)</span></td>
                 <td><code>CWE-918</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="https://github.com/patrickchugh/terravision/security/advisories/GHSA-m7rc-5c8j-747x">GHSA-m7rc-5c8j-747x</a></th>
+                <td><code>patrickchugh/terravision</code></td>
+                <td><span class="sev sev--low">Low</span></td>
+                <td><code>CWE-22</code>, <code>CWE-78</code>, <code>CWE-88</code>, <code>CWE-200</code></td>
               </tr>
             </tbody>
           </table>
